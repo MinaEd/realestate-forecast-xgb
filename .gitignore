@@ -13,10 +13,7 @@ venv/
 .ipynb_checkpoints
 
 # Data
-data/raw/
-data/processed/
 mlruns/
-models/
 *.parquet
 
 # VS Code
