@@ -1,0 +1,13 @@
+pandas>=1.5
+numpy==1.26.4
+scikit-learn
+seaborn
+xgboost
+mlflow
+fastapi
+uvicorn[standard]
+joblib
+matplotlib
+pyyaml
+statsmodels
+shap==0.43.0

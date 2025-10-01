@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.egg-info/
+.env
+.venv/
+venv/
+.env.* 
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+data/raw/
+data/processed/
+mlruns/
+models/
+*.parquet
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
