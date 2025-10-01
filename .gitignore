@@ -14,7 +14,6 @@ venv/
 
 # Data
 mlruns/
-*.parquet
 
 # VS Code
 .vscode/
